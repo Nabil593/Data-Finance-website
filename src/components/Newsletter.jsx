@@ -31,11 +31,11 @@ const Newsletter = () => {
         </button>
       </div>
 
-      <p className="text-xs sm:text-sm md:text-base">
+      <p className="text-xs sm:text-sm md:text-base"> 
         We care about the protection of your data.
       </p>
       <p className="text-xs sm:text-sm md:text-base text-center lg:text-left">
-        Read our
+        Read our 
         <a href="#" className="underline text-[#00df9a] ml-1">
           Privacy Policy
         </a>
