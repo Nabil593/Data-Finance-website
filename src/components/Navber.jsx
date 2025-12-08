@@ -23,7 +23,7 @@ const Navber = () => {
         </ul>
 
         {/* HAMBURGER ICON FOR MOBILE */}
-        <div className='md:hidden cursor-pointer z-20' onClick={toggleNav}>
+        <div className='md:hidden cursor-pointer z-20 fixed' onClick={toggleNav}>
             {
                 !navOpen ? <AiOutlineMenu size={20}/> : <AiOutlineClose size={20}/>
             }
